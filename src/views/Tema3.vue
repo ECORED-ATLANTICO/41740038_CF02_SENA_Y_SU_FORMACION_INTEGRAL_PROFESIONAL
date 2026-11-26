@@ -105,7 +105,7 @@
       img(src="@/assets/curso/tema2/img07.png", alt="")
     .row.justify-content-center.align-items-center.z-2.mb-4
       .col-lg-10(data-aos="fade-right")
-        p.banner-text La Ley 1755 establece como regla general un término de 15 días para resolver las peticiones. Determina, además, términos especiales: las peticiones de documentos e información deben resolverse dentro de 10 días y las consultas a las autoridades sobre materias a su cargo dentro de 30 días, salvo que exista una norma legal especial. Si excepcionalmente no es posible resolver dentro del término aplicable, la autoridad debe informar la situación antes de su vencimiento, explicar los motivos y señalar el plazo razonable en que responderá, dentro de los límites establecidos por la propia ley.
+        p.banner-text La Ley 1755 de 2015, expedida el 30 de junio, regula el derecho fundamental de petición. Conforme al artículo 14 del Código de Procedimiento Administrativo y de lo Contencioso Administrativo, sustituido por el artículo 1 de esta ley, el término general para resolver las peticiones es de quince (15) días hábiles siguientes a su recepción, salvo que exista una norma legal que establezca un término especial.
     
     .row.mb-5.justify-content-center.align-items-center
       .col-lg-10
@@ -248,35 +248,35 @@
         SlyderF(columnas="col-lg-12 col-xl-6 col-md-12 col-sm-12 p-3")
           .tarjeta.bg-fondo-05.p-4.h-100.br-15
             img(src='@/assets/curso/tema3/img19.svg', alt='', style="max-width: 90px;").mx-auto.mb-3
-            h4.text-center Legalidad
+            h5.text-center Legalidad
             p.text-center.mb-0 El tratamiento de los datos debe desarrollarse conforme con las disposiciones que regulan esta actividad.
           .tarjeta.bg-fondo-05.p-4.h-100.br-15
             img(src='@/assets/curso/tema3/img20.svg', alt='', style="max-width: 90px;").mx-auto.mb-3
-            h4.text-center Finalidad
+            h5.text-center Finalidad
             p.text-center.mb-0 Los datos deben tratarse con una finalidad legítima, que debe ser informada al titular.
           .tarjeta.bg-fondo-05.p-4.h-100.br-15
             img(src='@/assets/curso/tema3/img21.svg', alt='', style="max-width: 90px;").mx-auto.mb-3
-            h4.text-center Libertad
+            h5.text-center Libertad
             p.text-center.mb-0 Como regla general, el tratamiento requiere consentimiento previo, expreso e informado del titular, salvo las excepciones previstas por la ley.
           .tarjeta.bg-fondo-05.p-4.h-100.br-15
             img(src='@/assets/curso/tema3/img22.svg', alt='', style="max-width: 90px;").mx-auto.mb-3
-            h4.text-center Veracidad o calidad
+            h5.text-center Veracidad o calidad
             p.text-center.mb-0 La información debe ser veraz, completa, exacta, actualizada, comprobable y comprensible.
           .tarjeta.bg-fondo-05.p-4.h-100.br-15
             img(src='@/assets/curso/tema3/img23.svg', alt='', style="max-width: 90px;").mx-auto.mb-3
-            h4.text-center Transparencia
+            h5.text-center Transparencia
             p.text-center.mb-0 Debe garantizarse al titular la posibilidad de obtener información acerca de la existencia de datos que le conciernen.
           .tarjeta.bg-fondo-05.p-4.h-100.br-15
             img(src='@/assets/curso/tema3/img24.svg', alt='', style="max-width: 90px;").mx-auto.mb-3
-            h4.text-center Acceso y circulación restringida
+            h5.text-center Acceso y circulación restringida
             p.text-center.mb-0 Los datos personales no deben quedar disponibles indiscriminadamente y su circulación debe respetar las condiciones establecidas por la normativa.
           .tarjeta.bg-fondo-05.p-4.h-100.br-15
             img(src='@/assets/curso/tema3/img25.svg', alt='', style="max-width: 90px;").mx-auto.mb-3
-            h4.text-center Seguridad
+            h5.text-center Seguridad
             p.text-center.mb-0 La información debe manejarse mediante medidas que contribuyan a evitar adulteración, pérdida, consulta, uso o acceso no autorizado.
           .tarjeta.bg-fondo-05.p-4.h-100.br-15
             img(src='@/assets/curso/tema3/img26.svg', alt='', style="max-width: 90px;").mx-auto.mb-3
-            h4.text-center Confidencialidad
+            h5.text-center Confidencialidad
             p.text-center.mb-0 Quienes intervienen en el tratamiento deben garantizar la reserva de la información en los términos establecidos.
 
 

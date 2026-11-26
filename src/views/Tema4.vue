@@ -45,7 +45,7 @@
               .col-lg-auto.d-none.d-lg-block
                 img(src="@/assets/curso/tema2/img05.svg", style="max-width: 90px").mx-auto
               .col-lg
-                p.mb-0 Este contenido se introdujo en el primer componente formativo desde una perspectiva general. En este segundo componente, el interés cambia: el mapa se utiliza como herramienta para analizar requerimientos y orientar respuestas. 
+                p.mb-0 Este contenido se abordó en el primer componente formativo desde una perspectiva general. En este segundo componente, el interés cambia: el mapa se utiliza como herramienta para analizar requerimientos y orientar respuestas. 
 
         .col-lg-5
           p.mb-0 En el contexto del SENA, el mapa de procesos constituye un referente para comprender el funcionamiento institucional y reconocer cómo las diferentes actuaciones se articulan en el marco del Sistema Integrado de Gestión y Autocontrol (SIGA).

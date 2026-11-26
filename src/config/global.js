@@ -363,7 +363,7 @@ export default {
     },
     {
       referencia:
-        'Congreso de la República. (2020). Ley 2016 de 2020. Por la cual se adopta el Código de Integridad del Servicio Público Colombiano y se dictan otras disposiciones. Servicio Nacional de Aprendizaje [SENA], Normograma.',
+        'Congreso de la República de Colombia. (2020). Ley 2016 de 2020. Por la cual se adopta el Código de Integridad del Servicio Público Colombiano y se dictan otras disposiciones. Servicio Nacional de Aprendizaje [SENA], Normograma.',
       link: 'https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=107254',
     },
     {
@@ -380,11 +380,6 @@ export default {
       referencia:
         'Servicio Nacional de Aprendizaje [SENA]. (2024). Código de integridad. SENA.',
       link: 'https://www.sena.edu.co/es-co/sena/codigoeticabuengobierno/codigo_integridad_sena_2024.pdf',
-    },
-    {
-      referencia:
-        'Servicio Nacional de Aprendizaje [SENA]. (s. f.). Política de integridad: Código de integridad y conflicto de intereses. SENA.',
-      link: 'https://centrodeserviciosygestionempresarial.blogspot.com/2026/04/sabes-que-es-el-codigo-de-integridad.html',
     },
     {
       referencia:
@@ -426,17 +421,18 @@ export default {
           nombre: 'German Ramírez',
           cargo: 'Instructor',
           centro:
-            'Centro De Formación Para El Desarrollo Rural Y Minero - Regional Norte De Santander',
+            'Centro de Formación para el Desarrollo Rural y Minero - Regional Norte de Santander',
         },
         {
           nombre: 'María Roció Malagon',
           cargo: 'Equipo de diseño curricular',
-          centro: 'Centro De La Construcción - Regional Valle',
+          centro: 'Centro de la Construcción - Regional Valle',
         },
         {
           nombre: 'Yanin Lorena Rojas',
           cargo: 'Instructora de pedagogía',
-          centro: 'Centro de Diseño Tecnológico Industrial - Regional Valle',
+          centro:
+            'Centro de Diseño Tecnológico Industrial - Regional Valle del Cauca',
         },
         {
           nombre: 'María Fernanda Morales Angulo',

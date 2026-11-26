@@ -63,28 +63,28 @@
         SlyderF(columnas="col-lg-12 col-xl-6 col-md-12 col-sm-12 p-3")
           .tarjeta.bg-fondo-05.p-4.h-100.br-15
             img(src='@/assets/curso/tema1/img09.svg', alt='', style="max-width: 90px;").mx-auto.mb-3
-            h4.text-center Comprender
+            h5.text-center Comprender
             p.text-center.mb-0 Reconocer la solicitud y el contexto en el que se presenta.
 
           .tarjeta.bg-fondo-05.p-4.h-100.br-15
             img(src='@/assets/curso/tema1/img10.svg', alt='', style="max-width: 90px;").mx-auto.mb-3
-            h4.text-center Identificar
-            p.p-2.text-center.mb-0 Precisar la necesidad o el requerimiento que debe ser atendido.
+            h5.text-center Identificar
+            p.text-center.mb-0 Precisar la necesidad o el requerimiento que debe ser atendido.
 
           .tarjeta.bg-fondo-05.p-4.h-100.br-15
             img(src='@/assets/curso/tema1/img11.svg', alt='', style="max-width: 90px;").mx-auto.mb-3
-            h4.text-center Analizar
-            p.p-2.text-center.mb-0 Determinar qué información, proceso o dependencia se relaciona con la solicitud.
+            h5.text-center Analizar
+            p.text-center.mb-0 Determinar qué información, proceso o dependencia se relaciona con la solicitud.
 
           .tarjeta.bg-fondo-05.p-4.h-100.br-15
             img(src='@/assets/curso/tema1/img12.svg', alt='', style="max-width: 90px;").mx-auto.mb-3
-            h4.text-center Orientar
-            p.p-2.text-center.mb-0 Establecer la actuación o ruta institucional que corresponde.
+            h5.text-center Orientar
+            p.text-center.mb-0 Establecer la actuación o ruta institucional que corresponde.
 
           .tarjeta.bg-fondo-05.p-4.h-100.br-15
             img(src='@/assets/curso/tema1/img13.svg', alt='', style="max-width: 90px;").mx-auto.mb-3
-            h4.text-center Responder
-            p.p-2.text-center.mb-0 Comunicar de manera clara y pertinente la información o actuación institucional.
+            h5.text-center Responder
+            p.text-center.mb-0 Comunicar de manera clara y pertinente la información o actuación institucional.
 
     .row.mb-lg-4.mb-3.justify-content-center.align-items-center
       .col-lg-10.col-md-12
@@ -103,7 +103,7 @@
         figure
           img(src="@/assets/curso/tema1/img14.png", data-aos="zoom-in").mx-auto
       .col-lg-9.order-2.order-lg-1.mb-0.mb-lg-0
-        p.mb-3(data-aos="fade-right") La gestión pública orientada al usuario sitúa las necesidades de las personas como referente para organizar la prestación del servicio. Esto implica que los procedimientos institucionales no deben entenderse solamente como operaciones internas, sino como mecanismos que permiten materializar la actuación de la entidad frente a las solicitudes y necesidades de la ciudadanía. 
+        p.mb-3(data-aos="fade-right") La gestión pública orientada al usuario sitúa las necesidades de las personas como referentes para organizar la prestación del servicio. Esto implica que los procedimientos institucionales no deben entenderse solamente como operaciones internas, sino como mecanismos que permiten materializar la actuación de la entidad frente a las solicitudes y necesidades de la ciudadanía. 
         
         .container
           .row.align-items-center.bg-fondo-03.p-lg-4.p-3.mb-0
