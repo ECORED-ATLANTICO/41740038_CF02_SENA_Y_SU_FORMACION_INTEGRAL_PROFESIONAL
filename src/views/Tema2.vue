@@ -41,16 +41,16 @@
 
     
       .row.mb-lg-5.mb-5.justify-content-center.align-items-center
-        .col-lg-6.mb-4.mb-lg-0 
+        .col-lg-7.mb-4.mb-lg-0 
           .container
             .row.align-items-center.bg-fondo-02.p-lg-4.p-3.mb-0
               .col-lg-auto.d-none.d-lg-block
                 img(src="@/assets/curso/tema2/img05.svg", style="max-width: 90px").mx-auto
               .col-lg
-                p.mb-0 Por esta razón, antes de elaborar una respuesta resulta pertinente preguntarse: ¿qué necesita comprender la persona después de recibir esta información? 
+                p.mb-0 Por esta razón, antes de elaborar una respuesta resulta pertinente preguntarse: ¿qué necesita comprender la persona después de recibir esta información? Esta pregunta permite establecer prioridades y seleccionar los contenidos que contribuyen a atender el requerimiento.
 
-        .col-lg-6
-          p.mb-0 La tabla que se presenta a continuación, da respuesta a esta pregunta, permite establecer prioridades y seleccionar los contenidos que realmente contribuyen a atender el requerimiento.
+        .col-lg-5
+          p.mb-0 Una vez definido qué se necesita comunicar, es importante revisar cómo se presenta la información. La siguiente tabla compara prácticas que dificultan la comprensión con alternativas que favorecen una comunicación clara en la respuesta institucional. 
 
 
       .row.mb-5.justify-content-center.align-items-center
@@ -62,7 +62,7 @@
             table
               thead
                 tr
-                  th(style="width: 50%") Comunicación que dificulta la comprensión
+                  th Comunicación que dificulta la comprensión
                   th Comunicación clara
               tbody
                 tr

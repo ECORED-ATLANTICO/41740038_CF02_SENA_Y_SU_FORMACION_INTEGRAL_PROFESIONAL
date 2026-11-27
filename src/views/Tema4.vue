@@ -201,14 +201,16 @@
             .col-lg
               p.mb-0 No existe necesariamente una única ruta aplicable a todas las situaciones. La actuación dependerá de la naturaleza de la solicitud, la información disponible, la normativa, las competencias institucionales y, cuando corresponda, las características particulares de la persona que requiere atención.
 
-        p.mb-0 Por esta razón, construir una ruta exige tomar decisiones fundamentadas.
+        p.mb-0 Por esta razón, construir una ruta exige tomar decisiones fundamentadas y comprobar que las actuaciones previstas permitan atender la necesidad identificada.
 
 
     .container
       .titulo-con-imagen.mb-5(data-aos="fade-right")
         .titulo-con-imagen__fondo_2
           img.titulo-con-imagen__imagen(src="@/assets/curso/icono-subtitulo.png", style="width: 50px")
-          h3.titulo-con-imagen__texto_2 ¿Cómo construir una ruta de atención institucional?
+          h3.titulo-con-imagen__texto_2 ¿Qué permite reconocer una ruta de atención bien fundamentada? 
+
+    p.mb-4 Más allá de seguir una secuencia de pasos, es necesario revisar la relación entre el requerimiento, las responsabilidades institucionales y la orientación que recibe la persona. Los siguientes criterios permiten valorar esa relación: 
 
     .bg-full-width.bg-fondo-1
       .row.justify-content-center.align-items-center.mb-5
@@ -219,24 +221,24 @@
           SlyderF(columnas="col-lg-12 col-xl-6 col-md-12 col-sm-12 p-3")
             .tarjeta.bg-fondo-05.p-4.h-100.br-15
               img(src='@/assets/curso/tema4/img15.svg', alt='', style="max-width: 90px;").mx-auto.mb-3
-              h4.text-center Identificar la norma
-              p.text-center.mb-0 Reconocer qué disposición general puede resultar aplicable según la naturaleza del requerimiento.
+              h4.text-center Pertinencia 
+              p.text-center.mb-0 La ruta responde a la necesidad concreta de la persona.
             .tarjeta.bg-fondo-05.p-4.h-100.br-15
               img(src='@/assets/curso/tema4/img16.svg', alt='', style="max-width: 90px;").mx-auto.mb-3
-              h4.text-center Consultar el lineamiento
-              p.text-center.mb-0 Verificar los procedimientos, orientaciones y fuentes institucionales vigentes relacionados con la situación.
+              h4.text-center Sustento normativo y procedimental 
+              p.text-center.mb-0 Las actuaciones corresponden a las disposiciones y procedimientos aplicables. 
             .tarjeta.bg-fondo-05.p-4.h-100.br-15
               img(src='@/assets/curso/tema4/img17.svg', alt='', style="max-width: 90px;").mx-auto.mb-3
-              h4.text-center Reconocer la competencia
-              p.text-center.mb-0 Determinar qué proceso, dependencia o instancia tiene responsabilidad frente al requerimiento.
+              h4.text-center Competencia 
+              p.text-center.mb-0 Está definida la instancia responsable de gestionar o resolver el requerimiento. 
             .tarjeta.bg-fondo-05.p-4.h-100.br-15
               img(src='@/assets/curso/tema4/img18.svg', alt='', style="max-width: 90px;").mx-auto.mb-3
-              h4.text-center Utilizar el canal
-              p.text-center.mb-0 Gestionar la solicitud mediante el mecanismo institucional establecido.
+              h4.text-center Continuidad 
+              p.text-center.mb-0 La orientación permite comprender cómo continuará la atención y qué debe hacer la persona, cuando corresponda. 
             .tarjeta.bg-fondo-05.p-4.h-100.br-15
               img(src='@/assets/curso/tema4/img19.svg', alt='', style="max-width: 90px;").mx-auto.mb-3
-              h4.text-center Conservar la trazabilidad
-              p.text-center.mb-0 Mantener la información necesaria para conocer las actuaciones realizadas durante la gestión del requerimiento.
+              h4.text-center Trazabilidad
+              p.text-center.mb-0 Se conserva registro de las actuaciones realizadas y del estado del requerimiento. 
 
 
       .container
@@ -279,7 +281,6 @@
     
     #t_4_4.titulo-segundo.color-acento-contenido(data-aos="flip-up")
       h2 4.4 Atención prioritaria y poblaciones vulnerables
-
 
     .row.mb-lg-4.mb-5.justify-content-center.align-items-center
       .col-lg-3.col-md-8.mb-4.mb-lg-0.order-1.order-lg-1
