@@ -252,14 +252,20 @@
           :style="{'background-image': `url(${require_src('@/assets/curso/tema4/img20.png')})`}"
         )
         .bloque-texto-g__texto.p-4
-          p.mb-0 Una persona manifiesta que necesita corregir información relacionada con un servicio recibido del SENA. Una respuesta inmediata podría consistir en proporcionarle un canal general de atención. Sin embargo, una ruta mejor fundamentada comienza por establecer qué información necesita corregir, con qué servicio se relaciona y cuál es la naturaleza de la modificación solicitada.
+          p.d-block Una persona manifiesta que necesita corregir información relacionada con un servicio recibido del SENA.
+          p.d-block Proporcionarle únicamente un canal general de atención puede resultar insuficiente. Para definir una ruta pertinente, es necesario precisar qué información requiere corregir, con qué servicio se relaciona y cuál es la naturaleza de la modificación solicitada. 
 
-      .row.mb-lg-5.mb-5.justify-content-center.align-items-center
+      .row.mb-4.justify-content-center.align-items-center
         .col-lg-10.col-md-12
-          p.mb-3 Después debe verificarse el procedimiento aplicable, identificar el proceso relacionado y determinar la instancia competente. Solo entonces será posible orientar a la persona hacia el mecanismo correspondiente.
+          p.mb-3 Con esta información se verifica el procedimiento aplicable y se determina la instancia competente. La orientación debe explicar cómo se gestionará la solicitud, qué información o documentos se requieren, si corresponde, y cómo podrá consultarse su estado mediante los mecanismos institucionales disponibles. 
 
           .cajon.bg-color-02.p-4
-            p.mb-0 Direccionar correctamente no significa indicar rápidamente una dependencia. Significa comprender el requerimiento y establecer una ruta coherente con el proceso, la competencia y la normativa aplicable.
+            p.mb-0 La ruta queda mejor fundamentada cuando la persona comprende cómo continuará la atención y existe registro de las actuaciones realizadas. 
+
+    .row.mb-5.justify-content-center
+      .col-12.col-lg-10
+        .cajon.bg-color-04.p-4
+          p.mb-0 Una orientación adecuada parte de comprender el requerimiento y articula el procedimiento aplicable, la instancia competente y el mecanismo de atención, para que la persona sepa cómo continuará la gestión de su solicitud. 
 
     .container
       .row.justify-content-center.align-items-center.mb-3
@@ -269,13 +275,12 @@
               figure
                 img(src="@/assets/curso/tema5/img19.png", data-aos="fade-right").w-md-75.mx-auto
             .col-lg-8.order-1.order-md-1.order-lg-2.p-4.p-lg-3
-              p(data-aos="fade-left").mb-4 Ahora que reconoce los elementos que intervienen en la construcción de una ruta de atención, consulte el pódcast:
+              p(data-aos="fade-left").mb-4 Ahora que reconoce los elementos que intervienen en la construcción de una ruta de atención, consulte el pódcast “De la solicitud a la respuesta: cómo orientar un requerimiento institucional”. Durante su reproducción, podrá identificar cómo se relacionan la comprensión de la necesidad, la normativa, los procesos y la competencia institucional para orientar adecuadamente un requerimiento.
               TarjetaAudio.color-acento-contenido.bg-color-white.mb-3(
                 texto="De la solicitud a la respuesta: cómo orientar un requerimiento institucional"
                 tiempo
                 :audio="require_src('@/assets/curso/podcast/podcast1.mp3')"
               )
-              p.mb-0 Durante su reproducción, podrá identificar cómo se relacionan la comprensión de la necesidad, la normativa, los procesos y la competencia institucional para orientar adecuadamente un requerimiento.
 
     separador
     
